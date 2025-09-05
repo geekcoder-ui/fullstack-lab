@@ -1,0 +1,79 @@
+/* Basic setup */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+/* Navbar */
+.navbar {
+  background: black;
+  display: flex;
+  align-items: center;
+  position: fixed;   
+  top: 0;            
+  width: 100%;       
+  z-index: 1000;     
+}
+
+
+/* Navbar links and dropdown button */
+.navbar a, .dropbtn {
+  color: white;
+  text-decoration: none;
+  padding: 14px 20px;
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-size: 14px;
+}
+
+/* Hover effect */
+.navbar a:hover, .dropbtn:hover {
+  background: #444;
+}
+
+/* Dropdown */
+.dropdown {
+  position: relative;
+}
+
+/* Dropdown content */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 100%;   /* show below the button */
+  left: 0;     /* align with the button */
+  background: black;
+  min-width: 150px;
+  z-index: 999;
+}
+
+/* Dropdown links */
+.dropdown-content a {
+  display: block;
+  padding: 12px;
+  color: white;
+  text-decoration: none;
+}
+
+.dropdown-content a:hover {
+  background: #444;
+}
+
+/* Show dropdown when hovering */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* Search icon (push to right) */
+.search {
+  margin-left: auto; /* pushes search icon to the right */
+}
+/* Hero section with background image */
+.concert {
+  height: 100vh; /* full screen height */
+  background-image: url("https://images.unsplash.com/photo-1703764556561-34d416e1bccb?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8YmxhY2slMjBuJTIwd2hpdGUlMjBjb25jZXJ0fGVufDB8fDB8fHww"); /* your image */
+  background-size: cover;   /* cover the whole area */
+  background-position: center; /* center the image */
+}
